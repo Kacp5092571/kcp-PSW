@@ -16,3 +16,9 @@ No Mac updates (maybe in the distant future)
 In the future, this will be an actual OS with an .iso or an .img file,  
 
 but even then I'll actually make a decent webpage for it
+
+# Compiling Legacy Editions
+Go to:
+
+https://github.com/Kacp5092571/kcp-PSW/blob/main/COMPILING.md
+
