@@ -1,6 +1,8 @@
 # kcp-PSW
 The official OS for KCP.
 
+To check commands, type man in the app.
+
 # Notices
 
 This OS is proprietary, so it runs off of whatever OS you open it in.      
