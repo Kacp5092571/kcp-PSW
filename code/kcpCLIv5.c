@@ -29,7 +29,7 @@ void manuall(){
 
 void infor(){
 			printf("  oooo         oooo\n");
-			printf("  oooo       oooo\n");
+			printf("  oooo        oooo\n");
 			printf("  oooo       oooo\n");
 			printf("  oooo      oooo\n");
 			printf("  oooo     oooo\n");
