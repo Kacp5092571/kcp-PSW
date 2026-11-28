@@ -1,7 +1,3 @@
-# The show PXEs and "help" command are bugging right now.
-
-Please do not worry, we will get this fixed on Monday 30 Nov 2026!
-
 # kcp-PSW
 The official OS for KCP.
 
